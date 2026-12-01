@@ -1,0 +1,13 @@
+<!--
+  Isolated libvirt network for vulnerable lab VMs.
+  No <forward> element = no NAT/routing: VMs reach each other and the host only.
+  Install:
+    virsh net-define lab-net.xml && virsh net-start lab && virsh net-autostart lab
+-->
+<network>
+  <name>lab</name>
+  <bridge name="virbr-lab"/>
+  <ip address="10.10.10.1" netmask="255.255.255.0">
+    <dhcp><range start="10.10.10.100" end="10.10.10.200"/></dhcp>
+  </ip>
+</network>
