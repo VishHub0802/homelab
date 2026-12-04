@@ -1,0 +1,28 @@
+# sudo netstat -tlnp on Metasploitable 2 (target), 2026-12-04
+# Attack surface confirmed from inside the host. Note 1524 (root bindshell) served by xinetd.
+Proto Local Address        PID/Program
+tcp   0.0.0.0:512          4604/xinetd        (rexec)
+tcp   0.0.0.0:513          4604/xinetd        (rlogin)
+tcp   0.0.0.0:514          4604/xinetd        (rsh)
+tcp   0.0.0.0:1524         4604/xinetd        (root bindshell)
+tcp   0.0.0.0:21           4604/xinetd        (vsftpd)
+tcp   0.0.0.0:23           4604/xinetd        (telnet)
+tcp   0.0.0.0:25           4579/master        (postfix)
+tcp   0.0.0.0:80           4718/apache2
+tcp   0.0.0.0:111          3782/portmap
+tcp   0.0.0.0:139          4588/smbd
+tcp   0.0.0.0:445          4588/smbd
+tcp   0.0.0.0:1099         4737/rmiregistry
+tcp   0.0.0.0:2049         -                  (nfs)
+tcp   0.0.0.0:3306         4303/mysqld
+tcp   0.0.0.0:5432         4423/postgres
+tcp   0.0.0.0:5900         4760/Xtightvnc
+tcp   0.0.0.0:6000         4760/Xtightvnc     (X11)
+tcp   0.0.0.0:6667         4743/unrealircd
+tcp   0.0.0.0:6697         4743/unrealircd
+tcp   0.0.0.0:8009         4699/jsvc          (tomcat ajp13)
+tcp   0.0.0.0:8180         4699/jsvc          (tomcat)
+tcp   0.0.0.0:8787         4744/ruby          (drb)
+tcp6  :::2121              4643/proftpd
+tcp6  :::3632              4450/distccd
+tcp6  :::22                4344/sshd

@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-04
+- Lab 01 exploitation: rooted the Metasploitable target 3 different ways (1524 bindshell, vsftpd 2.3.4 backdoor manual + Metasploit/Meterpreter)
+- Lab 01 detection: analyzed vsftpd.log, netstat, and auth.log on the target; found auth-bypassing backdoors leave no auth-log trace
+- Lab 01 remediation table written; Lab 01 marked complete
+- Saved log evidence to scans/ (netstat-listening.txt, auth-log-excerpt.txt)
+
 ## 2026-11-30
 - Downloaded Kali 2026.3 (prebuilt QEMU image) and Metasploitable 2 (converted VMDK → qcow2)
 - Created `kali` VM (NICs on `default` + `lab`) and `metasploitable` VM (`lab` only)

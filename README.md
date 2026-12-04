@@ -47,7 +47,7 @@ The `lab` network has no forwarding to the outside, so vulnerable VMs on it can 
   4. [Cockpit web UI](setup/04-cockpit.md)
   5. [Lab VMs: Kali + Metasploitable 2](setup/05-lab-vms.md)
 - [`labs/`](labs/): lab write-ups (recon → exploit → detection → remediation)
-  - [Lab 01: Kali vs. Metasploitable 2](labs/lab01-kali-vs-metasploitable/) 🟡 in progress
+  - [Lab 01: Kali vs. Metasploitable 2](labs/lab01-kali-vs-metasploitable/) ✅ complete
   - [`TEMPLATE.md`](labs/TEMPLATE.md): template for new labs
 - [`configs/`](configs/): config files used in the build
 - [`CHANGELOG.md`](CHANGELOG.md): dated log of changes
@@ -57,7 +57,7 @@ The `lab` network has no forwarding to the outside, so vulnerable VMs on it can 
 - [x] Ubuntu Server install, SSH access
 - [x] KVM/libvirt, isolated lab network, Cockpit
 - [x] Lab VMs: Kali + Metasploitable 2 on the isolated network
-- [ ] Lab 1: Kali vs. Metasploitable 2 (recon done; exploitation next)
+- [x] Lab 1: Kali vs. Metasploitable 2 (complete)
 - [ ] Media server (Jellyfin in Docker) on the home network
 - [ ] pfSense/OPNsense VM as lab firewall
 - [ ] Active Directory lab (Windows Server DC + clients)

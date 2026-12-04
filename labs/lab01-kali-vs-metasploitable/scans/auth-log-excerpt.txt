@@ -1,0 +1,19 @@
+# /var/log/auth.log excerpt from Metasploitable 2 (target). Attacker = kali @ 10.10.10.172.
+
+### Nmap scan traces (2026-11-30) -- the scan was logged, tool named:
+Nov 30 16:29:44 in.rexecd[5006]: pam_unix_auth(rexec:auth): authentication failure
+Nov 30 16:30:52 sshd[5039]: Protocol major versions differ for 10.10.10.172: ... vs. SSH-1.5-Nmap-SSH1-Hostkey
+Nov 30 16:30:52 sshd[5046]: Protocol major versions differ for 10.10.10.172: ... vs. SSH-1.5-NmapNSE_1.0
+Nov 30 16:30:52 rshd[5064]: rsh denied to @kali as : Couldn't get address for your host
+
+### SSH login as msfadmin (2026-12-04) -- flagged, failed-then-success:
+Dec  4 15:13:01 sshd[4937]: reverse mapping checking getaddrinfo for kali [10.10.10.172] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec  4 15:13:09 sshd[4937]: Failed password for msfadmin from 10.10.10.172 port 44626 ssh2
+Dec  4 15:13:16 sshd[4937]: Accepted password for msfadmin from 10.10.10.172 port 44626 ssh2
+
+### Privileged commands audited via sudo:
+Dec  4 15:14:01 sudo: msfadmin : COMMAND=/bin/cat /var/log/vsftpd.log
+Dec  4 15:19:14 sudo: msfadmin : COMMAND=/bin/netstat -tlnp
+
+### NOT PRESENT: no auth.log entry for the bindshell (1524) or the vsftpd backdoor.
+### Both gave root but bypass PAM/authentication entirely.
